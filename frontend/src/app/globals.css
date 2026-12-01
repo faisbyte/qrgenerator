@@ -10,7 +10,6 @@
   --ink-3: #7b7266;
   --line: rgb(31 27 22 / 0.08);
   --accent: #c2410c;
-  --danger: #dc2626;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,7 +22,6 @@
     --ink-3: #8a847a;
     --line: rgb(239 233 222 / 0.08);
     --accent: #f0763a;
-    --danger: #e5484d;
   }
 }
 
@@ -36,10 +34,8 @@
   --color-ink-3: var(--ink-3);
   --color-line: var(--line);
   --color-accent: var(--accent);
-  --color-danger: var(--danger);
   /* The label is printed on white, so its ink never follows the theme. */
   --color-label-ink: #1f1b16;
-  --color-label-ink-2: #5e554a;
   --color-label-ink-3: #7b7266;
   --animate-rise: rise 400ms cubic-bezier(0.22, 1, 0.36, 1);
   --font-sans: var(--font-geist-sans);
