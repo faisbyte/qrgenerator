@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* Warm paper and black ink. The QR label stays white in both themes because it is a printed thing. */
+:root {
+  --page: #f7f4ee;
+  --card: #fdfbf7;
+  --raised: #efe9df;
+  --ink: #1f1b16;
+  --ink-2: #5e554a;
+  --ink-3: #7b7266;
+  --line: rgb(31 27 22 / 0.08);
+  --accent: #c2410c;
+  --danger: #dc2626;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #161513;
+    --card: #1c1a18;
+    --raised: #262421;
+    --ink: #efe9de;
+    --ink-2: #aaa398;
+    --ink-3: #8a847a;
+    --line: rgb(239 233 222 / 0.08);
+    --accent: #f0763a;
+    --danger: #e5484d;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
+  /* The label is printed on white, so its ink never follows the theme. */
+  --color-label-ink: #1f1b16;
+  --color-label-ink-2: #5e554a;
+  --color-label-ink-3: #7b7266;
+  --animate-rise: rise 400ms cubic-bezier(0.22, 1, 0.36, 1);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+}
