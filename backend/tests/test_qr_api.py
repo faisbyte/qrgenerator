@@ -31,3 +31,9 @@ def test_unencodable_data_is_rejected(client, data):
     response = client.get("/api/qr", params={"data": data})
 
     assert response.status_code == 422
+
+
+def test_qr_images_can_be_cached_by_the_cdn(client):
+    response = client.get("/api/qr", params={"data": "https://example.com"})
+
+    assert response.headers["cache-control"] == "public, max-age=31536000, immutable"
